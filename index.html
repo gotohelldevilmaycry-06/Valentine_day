@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <audio id="bg-music" loop>
+        <source src="pyar.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="valentine-music">
+        <source src="happy-valentine-bubbu.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="no-music">
+        <source src="no-valentine.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="score-board">
+                <span>❤️ Love Meter: </span>
+                <div class="progress-bar">
+                    <div id="love-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="start-screen" class="screen active">
+            <h1>Catch the Love!</h1>
+            <p>Catch enough hearts to reveal a special question...</p>
+            <button id="start-btn" class="btn">Start Game</button>
+        </div>
+
+        <div id="proposal-screen" class="screen hidden">
+            <div class="proposal-content">
+                <h1>Will You Be My Valentine?</h1>
+                <p class="sub-text">You caught my heart!</p>
+                <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">YES!</button>
+                    <button id="no-btn" class="btn no-btn">No</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="celebration-screen" class="screen hidden">
+            
+            <div class="media-row">
+                <div class="media-frame">
+                    <img src="bu.jpeg" alt="My Valentine">
+                </div>
+                
+                <div class="media-frame">
+                    <video autoplay loop muted playsinline>
+                        <source src="bu_vid.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <h1>Happy Valentine Day Bubbuu !! </h1>
+            <p>I love you !</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
